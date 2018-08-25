@@ -19,3 +19,9 @@ pause
 # 说明
 * VBS不区分大小写
 * wscript.Quit 代表本脚本文件执行完成退出code，不能改写任何拼写
+
+# demo 源码
+https://github.com/iRoboter/mynotes/tree/master/VBS%20exit%20code
+
+# 参考
+https://ss64.com/vb/quit.html

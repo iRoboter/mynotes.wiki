@@ -1,3 +1,4 @@
 Welcome to the mynotes wiki!
 
-# VBS notes
+# VB/VBS
+[VBS exit code](https://github.com/iRoboter/mynotes/wiki/VBS--exit-code)
